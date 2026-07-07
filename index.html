@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>plateforme educative</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>plateforme educative</h1>
+        <nav>
+            <a href="#index.html">Accueil</a>
+            <a href="#apropos.html">À propos</a>
+            <a href="#services.html">Services</a>
+            <a href="#contact.html">Contact</a>
+            <a href="#connexion.html">Connexion</a>
+        </nav>
+    </header>
+    <h1 id="index.html"></h1>
+    <div class="hero">
+        <img src="image/education1.png" alt="hero">
+        <h1>BIEN VENUS SUR NOTRE PLATEFORME EDUCATIVE</h1>
+    </div>
+
+    <section class="about">
+        <div class="hero-section">
+            <h1 id="apropos.html">À propos</h1>
+            <p> À Propos de Notre Plateforme Éducative</p>
+        </div>
+
+
+        <p>
+            <strong> Notre plateforme éducative accompagne les étudiants dans leur formation
+                professionnelle. Nous proposons plusieurs filières adaptées aux besoins
+                du marché du travail.</strong>
+        </p>
+
+        <!-- Informatique de Gestion -->
+        <div class="filiere">
+            <h1>Informatique de Gestion</h1>
+            <div class="images">
+                <img src="image/education7.png" alt="Informatique de gestion">
+                <img src="image/education4.png" alt="Informatique de gestion">
+                <img src="image/education7.png" alt="Informations de gestion">
+            </div>
+            <p>
+                <b> La filière Informatique de Gestion forme les étudiants à la gestion
+                    des systèmes informatiques, des bases de données et des applications.</b>
+            </p>
+        </div>
+
+        <!-- Electromécanique -->
+        <div class="filiere">
+            <h1>Électromécanique</h1>
+            <div class="images">
+                <img src="image/education2.png" alt="Electromécanique">
+                <img src="image/education3.png" alt="Electromécanique">
+                <img src="image/education10.png" alt="Electromécanique">
+            </div>
+            <p>
+                <b>Cette filière prépare les étudiants à l'installation, la maintenance
+                    et la réparation des systèmes électriques et mécaniques.</b>
+            </p>
+        </div>
+
+        <!-- Administration -->
+        <div class="filiere">
+            <h1>Administration</h1>
+            <div class="images">
+                <img src="image/education5.png" alt="Administration">
+                <img src="image/etucation6.png" alt="Administration">
+                <img src="image/education11.png" alt="Administration">
+            </div>
+            <p>
+                <b>La filière Administration développe les compétences en gestion,
+                    communication et organisation des entreprises.</b>
+            </p>
+        </div>
+
+    </section>
+
+
+
+    <header class="app">
+        <h1 id="services.html">Nos Services</h1>
+    </header>
+    <section class="services">
+
+        <div class="service">
+            <h2>Informatique de Gestion</h2>
+            <h3>les option possible dans l'Informatique</h3>
+            <ol type="1">
+                <li><b>Développement Web</b></li>
+                <p>
+                    Création de sites web moderne,dynamiques et interactifs adaptés aux
+                    besoins des entreprises et des utilisateurs.
+                </p>
+                <li><b>Infographie</b></li>
+                <li><b>Bureautique</b></li>
+                <li><b>systèmes d'Informations</b></li>
+            </ol>
+        </div>
+
+        <div class="service">
+            <h2>Électromécanique</h2>
+            <p>
+                Apprentissage de la maintenance des équipements
+                électriques et mécaniques avec des travaux pratiques.
+            </p>
+        </div>
+
+        <div class="service">
+            <h2>Administration</h2>
+            <p>
+                Formation en gestion administrative, communication,
+                comptabilité et gestion des ressources humaines.
+            </p>
+        </div>
+
+        <div class="service">
+            <h2>Accompagnement des Étudiants</h2>
+            <p>
+                Suivi pédagogique et assistance pour favoriser
+                la réussite académique des étudiants.
+            </p>
+        </div>
+
+    </section>
+
+    <header class="app">
+        <h1 id="contact.html">Contactez-nous</h1>
+    </header>
+    <strong>
+        <p>Nous sommes à votre disposition pour répondre à vos questions.</p>
+    </strong>
+    <section class="contact">
+        <div class="contact-info">
+            <h2>Informations de contact</h2>
+            <p><strong>Adresse :</strong>fass mbao Dakar, Sénégal</p>
+            <p><strong>Téléphone :</strong> +221 77 907 22 50</p>
+            <p><strong>Email :</strong> contactakhybou@gmail.com</p>
+        </div>
+
+        <form class="contact-form">
+            <h2>Envoyez-nous un message</h2>
+
+            <input type="text" placeholder="Votre nom" required>
+
+            <input type="email" placeholder="Votre email" required>
+
+            <input type="tel" name="telephone" pattern="[0-9]{9}" placeholder="Entrer votre numéro de telephone">
+
+            <textarea placeholder="Votre message" rows="6" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+
+
+    <header class="app">
+        <h1 id="connexion.html">Connexion</h1>
+    </header>
+    <div class="login-container">
+        <form class="login-form">
+            <h1>Connexion</h1>
+
+            <input type="email" placeholder="Adresse e-mail" required>
+
+            <input type="password" placeholder="Mot de passe" required>
+
+            <input type="tel" name="telephone" pattern="[0-9]{9}" placeholder="Entrer votre numéro de telephone">
+
+            <button type="submit">Se connecter</button>
+
+            <p>Vous n'avez pas de compte ?
+                <a href="#">S'inscrire ici</a>
+            </p>
+        </form>
+    </div>
+
+
+    <footer>
+        <p>Ma plateforme educative 2025/2026</p>
+    </footer>
+
+</body>
+
+</html>
